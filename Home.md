@@ -1,0 +1,3 @@
+Welcome to the lifesaverqr wiki!
+
+An emergency QR code, when placed in your vehicle or carried with you, can be scanned by first responders or Good Samaritans in case of an accident. It contains vital information such as your name, emergency contact details, blood group, and medical history](https://github.com/nawabkh2040/lifesaverqr#an-emergency-qr-code-when-placed-in-your-vehicle-or-carried-with-you-can-be-scanned-by-first-responders-or-good-samaritans-in-case-of-an-accident-it-contains-vital-information-such-as-your-name-emergency-contact-details-blood-group-and-medical-history
